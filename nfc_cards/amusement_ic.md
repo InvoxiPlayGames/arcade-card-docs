@@ -13,7 +13,7 @@ standard across all major Japanese arcade vendors. All modern cards issued by
 Konami, SEGA, Taito and Bandai Namco use this standard.
 
 All Amusement IC cards are either "FeliCa Lite" or "FeliCa Lite-S" cards, as
-verifiable by the PMm value.
+identified by the PMm value.
 
 * [Generic](#generic) (applies to all Amusement IC cards)
 * [Konami e-amusement pass](#konami-e-amusement-pass)
@@ -68,6 +68,40 @@ Possible vendor codes are:
 * `30` - Taito NESiCA
 
 TODO: document the checksum algorithm
+
+This block of data is marked as read-only in MC block.
+
+### S_PAD1-S_PAD4
+
+Unknown usage and contents. Marked as requiring authentication to read in MC
+block.
+
+### S_PAD5-S_PAD8
+
+Unused and empty (all 00's from factory). Requires authentication to write
+according to MC block.
+
+### S_PAD9-S_PAD13
+
+Unused and empty (all 00's from factory). Unauthenticated and can be written to
+according to MC block.
+
+### Memory Configuration (MC)
+
+These values should be the same across vendors, but I haven't checked Banapass
+or Nesica.
+
+| Field | Value | Description |
+|-|-|-|
+| 0-1 | `FE 7F` | Read-only S_PAD0 and MC[0]-[1], MC[6]-[12] |
+| 2 | `00` | Read-only System Blocks and MC[2]-[5] |
+| 3 | `00` | Card is not NDEF-compatible |
+| 4 | `07` | RF parameter (Lite-S specified value) |
+| 5 | `01` | MAC is required for data write |
+| 6-7 | `1E 00` | S_PAD1-S_PAD4 requires Read After Authentication |
+| 8-9 | `FF 41` | S_PAD0-S_PAD8, REG requires Write After Authentication |
+| 10-11 | `FF 41` | S_PAD0-S_PAD8, REG requires Write With MAC |
+| 12 | `01` | STATE requires Write With MAC |
 
 ## Konami e-amusement pass
 

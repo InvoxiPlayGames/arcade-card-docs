@@ -2,7 +2,7 @@
 
 Last updated: 8th December 2026
 
-Stub page. Only 1 sample from a Pump It Up 2023 Phoenix card.
+Stub page.
 
 # Andamiro AM.PASS
 
@@ -16,8 +16,6 @@ AM.PASS cards are NFC-V (ISO 15693) cards reporting with type NXP ICODE SLI.
 in reversed byte order. I haven't yet figured out why that is yet.
 
 ## Data Blocks
-
-TODO: double check this against other cards
 
 28 blocks of data of 4 bytes each, block 0x1B contains ASCII `W_OK`, everything
 else is zeroed.
