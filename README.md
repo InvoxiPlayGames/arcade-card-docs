@@ -12,7 +12,11 @@ is useful to anyone else.
     * This includes all modern Konami e-amusement pass, SEGA AiMe, Bandai Namco
       Passport and Taito NESiCA cards.
 * [Andamiro AM.PASS](./nfc_cards/am_pass.md)
-* [Legacy/"Blue" Taito NESiCA](./nfc_cards/blue_nesica.md)
+* [Legacy/"Blue" Taito NESiCA](./nfc_cards/nesica.md)
+
+### Game Behaviour
+
+* [Konami](./game_behaviour/konami.md)
 
 ## References
 

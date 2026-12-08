@@ -12,7 +12,8 @@ AM.PASS cards are NFC-V (ISO 15693) cards reporting with type NXP ICODE SLI.
 
 `E0 04 01 00 xx xx xx xx`
 
-"xx" changes for every card.
+"xx" changes for every card. Note that some (most?) NFC-V readers read the ID
+in reversed byte order. I haven't yet figured out why that is yet.
 
 ## Data Blocks
 
