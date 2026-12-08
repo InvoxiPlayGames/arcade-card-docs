@@ -1,0 +1,26 @@
+# Emma's Arcade Card Docs
+
+I haven't found a good resource on low-ish level documentation on how arcade IC
+cards actually behave and operate. I'm just throwing notes on here in hopes it
+is useful to anyone else.
+
+## Table of Contents
+
+### NFC Cards
+
+* [Amusement IC](./nfc_cards/amusement_ic.md)
+    * This includes all modern Konami e-amusement pass, SEGA AiMe, Bandai Namco
+      Passport and Taito NESiCA cards.
+* [Andamiro AM.PASS](./nfc_cards/am_pass.md)
+* [Legacy/"Blue" Taito NESiCA](./nfc_cards/blue_nesica.md)
+
+## References
+
+* [Bottersnike's SEGA Arcade Wiki](https://sega.bsnk.me/allnet/amusement_ic/)
+* Sony's official FeliCa documentation
+
+## Contributing
+
+If you've got information that would be useful to put in these notes, feel free
+to submit a pull request, however **AI-generated text won't be accepted**, for
+fairly obvious reasons.
