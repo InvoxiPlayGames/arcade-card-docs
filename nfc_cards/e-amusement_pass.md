@@ -1,8 +1,8 @@
 **Emma's Arcade Card Docs - NFC Cards**
 
-Last updated: 8th December 2026
+Last updated: 9th December 2026
 
-Stub page. This is all just guessing I haven't checked a real card myself yet.
+Stub page.
 
 # Legacy Konami e-amusement pass
 
@@ -14,6 +14,9 @@ Stub page. This is all just guessing I haven't checked a real card myself yet.
 The older-style red or gray e-AMUSEMENT pass cards are NFC-V (ISO 15693) cards
 reporting with type NXP ICODE SLI.
 
+These are identical in format to [Andamiro AM.PASS](./am_pass.md), card UIDs are
+checked to be issued by the right company server-side on official networks.
+
 ### Serial Number / UID
 
 `E0 04 01 00 xx xx xx xx`
@@ -23,7 +26,8 @@ in reversed byte order. I haven't yet figured out why that is yet.
 
 ### Data Blocks
 
-TODO
+28 blocks of data of 4 bytes each, block 0x1B contains ASCII `W_OK`, everything
+else is zeroed.
 
 ## White Cards (2016-2018)
 

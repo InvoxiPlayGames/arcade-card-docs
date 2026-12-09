@@ -6,7 +6,8 @@ Stub page. Only 1 sample from a generic design blue NESiCA.
 
 # Legacy/"Blue" Taito NESiCA
 
-*For info on Amusement IC / "Red" NESiCA, see [Amusement IC](./amusement_ic.md)*
+*For info on Amusement IC / "Red" NESiCA, see
+[Amusement IC](./amusement_ic.md).*
 
 Blue NESiCA cards are NFC-A (ISO/IEC 14443 Type A) cards implementing the MIFARE
 Ultralight protocol.

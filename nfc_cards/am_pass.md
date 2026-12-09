@@ -1,12 +1,17 @@
 **Emma's Arcade Card Docs - NFC Cards**
 
-Last updated: 8th December 2026
+Last updated: 9th December 2026
 
 Stub page.
 
 # Andamiro AM.PASS
 
 AM.PASS cards are NFC-V (ISO 15693) cards reporting with type NXP ICODE SLI.
+
+These are identical in format to
+[Red/Gray e-AMUSEMENT PASS](./e-amusement_pass.md#redgray-cards-2006-2016),
+card UIDs are checked to be issued by the right company server-side on official
+networks.
 
 ## Serial Number / UID
 
