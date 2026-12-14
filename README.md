@@ -12,6 +12,7 @@ is useful to anyone else.
     * This includes all modern Konami e-amusement pass, SEGA AiMe, Bandai Namco
       Passport and Taito NESiCA cards.
 * [Andamiro AM.PASS](./nfc_cards/am_pass.md)
+* [Legacy/"Red" SEGA AiMe](./nfc_cards/aime.md)
 * [Legacy Konami e-amusement pass](./nfc_cards/e-amusement_pass.md)
 * [Legacy/"Blue" Taito NESiCA](./nfc_cards/nesica.md)
 
@@ -23,6 +24,8 @@ is useful to anyone else.
 
 * [Bottersnike's SEGA Arcade Wiki](https://sega.bsnk.me/allnet/amusement_ic/)
 * Sony's official FeliCa documentation
+* My friend's arcade cards that they let me scan
+* [Flipper Zero firmware](https://github.com/flipperdevices/flipperzero-firmware/tree/dev/applications/main/nfc/plugins/supported_cards)
 
 ## Contributing
 

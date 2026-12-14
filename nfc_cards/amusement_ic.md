@@ -1,6 +1,6 @@
 **Emma's Arcade Card Docs - NFC Cards**
 
-Last updated: 8th December 2026
+Last updated: 14th December 2026
 
 Much of this information is from
 [Bottersnike's SEGA Arcade Wiki](https://sega.bsnk.me/allnet/amusement_ic/).
@@ -97,7 +97,7 @@ or Nesica.
 | 2 | `00` | Read-only System Blocks and MC[2]-[5] |
 | 3 | `00` | Card is not NDEF-compatible |
 | 4 | `07` | RF parameter (Lite-S specified value) |
-| 5 | `01` | MAC is required for data write |
+| 5 | `01` | MAC is required for Card Key, CKV write |
 | 6-7 | `1E 00` | S_PAD1-S_PAD4 requires Read After Authentication |
 | 8-9 | `FF 41` | S_PAD0-S_PAD8, REG requires Write After Authentication |
 | 10-11 | `FF 41` | S_PAD0-S_PAD8, REG requires Write With MAC |
