@@ -11,7 +11,7 @@ implementing the MIFARE Classic 1K protocol.
 
 ## Authentication
 
-Both key A and key B are `57 43 43 46 76 32` ("WCCFv2").
+Both key A and key B, for all sectors, are `57 43 43 46 76 32` ("WCCFv2").
 
 ## Data Blocks
 
@@ -21,9 +21,12 @@ Both key A and key B are `57 43 43 46 76 32` ("WCCFv2").
 
 | Offset | Length | Description |
 |-|-|-|
-| `0x0` | `0x4` | Card UID |
-| `0x4` | `0x4` | Unknown (seen as `C4 88 04 00`) |
-| `0x8` | `0x8` | Manufacturer data (seen as `C8 51 00 20 00 00 00 15`) |
+| `0x0` | `0x4` | Card NUID |
+| `0x4` | `0x3` | Unknown (seen as `C4 88 04`) |
+| `0x7` | `0x9` | Manufacturer data (seen as `00 C8 51 00 20 00 00 00 15`) |
+
+TODO UID or NUID? does the manufacturer data change between cards/special
+editions?
 
 #### Block 1 (AiMe Magic)
 
@@ -50,7 +53,7 @@ is the card's serial (encrypted) and "z" is a digest.
 See [Bottersnike's wiki](https://sega.bsnk.me/allnet/access_codes/classic/)
 for more information.
 
-#### Block 3 (ACL)
+#### Block 3 (ACL / Sector Trailer)
 
 Access control bits are `70 F8 78 11` (TODO)
 

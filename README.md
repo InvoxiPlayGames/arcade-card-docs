@@ -24,6 +24,7 @@ is useful to anyone else.
 
 * [Bottersnike's SEGA Arcade Wiki](https://sega.bsnk.me/allnet/amusement_ic/)
 * Sony's official FeliCa documentation
+* NXP's official MIFARE documentation
 * My friend's arcade cards that they let me scan
 * [Flipper Zero firmware](https://github.com/flipperdevices/flipperzero-firmware/tree/dev/applications/main/nfc/plugins/supported_cards)
 
