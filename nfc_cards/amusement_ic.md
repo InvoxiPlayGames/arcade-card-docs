@@ -112,17 +112,21 @@ Dumped from a generic design e-amusement pass. Card type FeliCa Lite-S.
 | DFC | "ID" block | `00 68` |
 | ARB | "ID" block | `05 73 02 01 03 00` |
 
-A special design (SDVX Exceed Gear) card had `05 73 02 01 04 00`.
+A special design (SDVX Exceed Gear) card had `05 73 02 01 04 00` in ARB.
 TODO research
 
 ## Bandai Namco Passport
 
-Dumped from a generic design Bandai Namco Passport. Card type FeliCa Lite-S.
+Dumped from a generic design yellow Banapassport with Amusement IC. Card type
+FeliCa Lite-S.
 
 | Field | Location | Value |
 |-|-|-|
 | DFC | "ID" block | `00 2A` |
 | ARB | "ID" block | `27 10 00 00 00 00` |
+
+A red design ("Bandai Namco Passport" branding) card had `27 11 00 00 00 00` in
+ARB. TODO research.
 
 Some earlier Amusement IC Banapassport cards may have a DFC of `00 3A` and be
 card type FeliCa Lite.
