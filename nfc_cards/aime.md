@@ -6,6 +6,9 @@ Stub page. Inferred from Flipper Zero firmware.
 
 # Legacy/"Red" SEGA AiMe
 
+*For info on Amusement IC / White/Blue AiMe, see
+[Amusement IC](./amusement_ic.md)*.
+
 Older (black and red) AiMe cards are NFC-A (ISO/IEC 14443 Type A) cards
 implementing the MIFARE Classic 1K protocol.
 

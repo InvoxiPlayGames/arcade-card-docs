@@ -124,6 +124,9 @@ Dumped from a generic design Bandai Namco Passport. Card type FeliCa Lite-S.
 | DFC | "ID" block | `00 2A` |
 | ARB | "ID" block | `27 10 00 00 00 00` |
 
+Some earlier Amusement IC Banapassport cards may have a DFC of `00 3A` and be
+card type FeliCa Lite.
+
 ## Taito NESiCA ("Red" NESiCA)
 
 Inferred, not checked against a real card (yet)

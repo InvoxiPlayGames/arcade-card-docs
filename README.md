@@ -15,6 +15,7 @@ is useful to anyone else.
 * [Legacy/"Red" SEGA AiMe](./nfc_cards/aime.md)
 * [Legacy Konami e-amusement pass](./nfc_cards/e-amusement_pass.md)
 * [Legacy/"Blue" Taito NESiCA](./nfc_cards/nesica.md)
+* [Legacy Banapassport](./nfc_cards/banapassport.md)
 
 ### Game Behaviour
 
@@ -23,10 +24,18 @@ is useful to anyone else.
 ## References
 
 * [Bottersnike's SEGA Arcade Wiki](https://sega.bsnk.me/allnet/amusement_ic/)
-* Sony's official FeliCa documentation
-* NXP's official MIFARE documentation
 * My friend's arcade cards that they let me scan
 * [Flipper Zero firmware](https://github.com/flipperdevices/flipperzero-firmware/tree/dev/applications/main/nfc/plugins/supported_cards)
+* Sony's official FeliCa documentation
+* NXP's official MIFARE documentation
+
+## Disclaimer
+
+All brand references are used solely for informational purposes. This
+documentation is not to be used in place of manufacturer's official
+documentation. This repository is not associated with or endorsed by any
+companies named, and all information was obtained via legitimate reverse
+engineering.
 
 ## Contributing
 
