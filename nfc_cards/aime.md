@@ -1,8 +1,8 @@
 **Emma's Arcade Card Docs - NFC Cards**
 
-Last updated: 14th December 2026
+Last updated: 24th December 2026
 
-Stub page. Inferred from Flipper Zero firmware.
+Stub page. Inferred from Flipper Zero firmware and RE.
 
 # Legacy/"Red" SEGA AiMe
 
@@ -28,16 +28,15 @@ Both key A and key B, for all sectors, are `57 43 43 46 76 32` ("WCCFv2").
 | `0x4` | `0x3` | Unknown (seen as `C4 88 04`) |
 | `0x7` | `0x9` | Manufacturer data (seen as `00 C8 51 00 20 00 00 00 15`) |
 
-TODO UID or NUID? does the manufacturer data change between cards/special
-editions?
+TODO does the manufacturer data change between cards/special editions?
 
 #### Block 1 (AiMe Magic)
 
 | Offset | Length | Description |
 |-|-|-|
 | `0x0` | `0x4` | AiMe magic ("SBSD" / `53 42 53 44`) |
-| `0x4` | `0x9` | Padding bytes (always zeroed) |
-| `0xD` | `0x3` | Checksum |
+| `0x4` | `0x8` | Padding bytes (always zeroed) |
+| `0xC` | `0x4` | Unknown (Serial?) |
 
 (TODO checksum)
 
